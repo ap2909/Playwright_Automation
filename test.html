@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Title</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+  </style>
+
+</head>
+<body>
+  <header>
+    <h1>Welcome</h1>
+  </header>
+  <main>
+    <p>Start building your content here.</p>
+  </main>
+  <footer>
+    <p>&copy; 2026 Your Name</p>
+  </footer>
+
+
+
+
+<label>FirstNum</lable>
+<input type="text" id="firstNum"> <br>
+<label>SecondNum</lable>
+<input type="text" class="secondNum"> <br> <br>
+
+<button onclick="calc()">Click for addition</button> 
+
+<script>
+
+function myfun(){
+
+alert("hiii");
+}
+
+function calc(){
+
+  var a = document.getElementById("firstNum");
+var b = document.getElementsByClassName("secondNum");
+var c = a.value+b.value;
+console.log(c.value);
+alert("addition is"+c);
+
+}
+
+</script>
+</body>
+</html>
